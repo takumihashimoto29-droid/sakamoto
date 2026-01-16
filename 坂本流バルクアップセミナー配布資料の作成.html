@@ -1,0 +1,1039 @@
+<!DOCTYPE html>
+<html lang="ja" data-theme="light" style=""><head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>坂本流！！僕はこれでデカくなったバルクアップセミナー！！メニューの作り方編</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@picocss/pico@2/css/pico.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;700&amp;display=swap" rel="stylesheet">
+    <style>
+      body {
+        max-width: 900px;
+        margin: 0 auto;
+        padding: 40px 20px;
+        box-sizing: border-box;
+        font-family:
+          'Noto Sans JP', 'Yu Gothic', '游ゴシック', YuGothic, '游ゴシック体', 'Meiryo', 'メイリオ', sans-serif;
+        color: #333;
+        line-height: 1.8;
+        background-color: #fff;
+      }
+      
+      /* Reset all inline background colors */
+      * {
+        background-color: transparent !important;
+        color: #333 !important;
+      }
+      
+      body {
+        background-color: #fff !important;
+      }
+      
+      h1, h2, h3, h4 {
+        color: #667eea !important;
+      }
+      
+      .chapter-title-main,
+      .chapter-title-sub {
+        color: white !important;
+      }
+      
+      th {
+        background-color: #eee !important;
+      }
+      
+      .diagram-box {
+        background-color: #f0f4ff !important;
+      }
+      
+      .column-box {
+        background-color: #faf5ff !important;
+      }
+      
+      .chapter-title-page {
+        background: linear-gradient(135deg, #667eea 0%, #764ba2 100%) !important;
+      }
+      
+      @media print {
+        body {
+          max-width: 210mm;
+          padding: 20mm;
+          background-color: white !important;
+        }
+      }
+
+      /* Section Layout for Web */
+      .page-break {
+        margin: 60px 0;
+        border-top: 2px solid #ddd;
+        padding-top: 40px;
+      }
+      
+      @media print {
+        .page-break {
+          page-break-after: always;
+          break-after: page;
+          height: 0;
+          margin: 0;
+          border: none;
+          padding: 0;
+        }
+      }
+
+      h1 {
+        font-size: 32pt;
+        text-align: center;
+        margin-top: 60px;
+        margin-bottom: 30px;
+        font-weight: 700;
+        line-height: 1.4;
+        color: #667eea;
+      }
+      
+      @media print {
+        h1 {
+          font-size: 24pt;
+          margin-top: 60mm;
+          margin-bottom: 20mm;
+          color: #333;
+        }
+      }
+
+      h2 {
+        font-size: 20pt;
+        border-bottom: 3px solid #667eea;
+        padding-bottom: 10px;
+        margin-top: 40px;
+        margin-bottom: 20px;
+        color: #667eea;
+      }
+
+      h3 {
+        font-size: 16pt;
+        margin-top: 30px;
+        margin-bottom: 15px;
+        border-left: 5px solid #764ba2;
+        padding-left: 15px;
+        color: #764ba2;
+      }
+      
+      @media print {
+        h2 {
+          font-size: 18pt;
+          margin-top: 10mm;
+          margin-bottom: 10mm;
+          border-bottom: 2px solid #333;
+          color: #333;
+        }
+        h3 {
+          font-size: 14pt;
+          margin-top: 8mm;
+          margin-bottom: 5mm;
+          border-left: 5px solid #555;
+          color: #333;
+        }
+      }
+
+      h4 {
+        font-size: 12pt;
+        margin-top: 5mm;
+        margin-bottom: 3mm;
+        font-weight: bold;
+      }
+
+      p {
+        font-size: 12pt;
+        margin-bottom: 15px;
+        text-align: justify;
+        line-height: 1.9;
+      }
+      
+      @media print {
+        p {
+          font-size: 11pt;
+          margin-bottom: 5mm;
+        }
+      }
+
+      .cover-subtitle {
+        font-size: 18pt;
+        text-align: center;
+        margin-bottom: 50px;
+        font-weight: normal;
+        color: #764ba2;
+      }
+
+      .cover-info {
+        text-align: center;
+        margin-top: 50px;
+        font-size: 13pt;
+        line-height: 2;
+      }
+      
+      @media print {
+        .cover-subtitle {
+          font-size: 16pt;
+          margin-bottom: 40mm;
+          color: #333;
+        }
+        .cover-info {
+          margin-top: 40mm;
+          font-size: 12pt;
+        }
+      }
+
+      .toc-list {
+        list-style-type: none;
+        padding: 0;
+      }
+
+      .toc-list li {
+        font-size: 15pt;
+        margin-bottom: 15px;
+        border-bottom: 2px dotted #667eea;
+        padding-bottom: 10px;
+        padding-left: 20px;
+        position: relative;
+      }
+      
+      .toc-list li:before {
+        content: "▶";
+        position: absolute;
+        left: 0;
+        color: #667eea;
+        font-size: 12pt;
+      }
+      
+      @media print {
+        .toc-list li {
+          font-size: 14pt;
+          margin-bottom: 5mm;
+          border-bottom: 1px dotted #ccc;
+          padding-bottom: 2mm;
+        }
+        .toc-list li:before {
+          color: #333;
+        }
+      }
+
+      .chapter-title-page {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        min-height: 300px;
+        text-align: center;
+        padding: 60px 20px;
+        background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        border-radius: 10px;
+        margin: 40px 0;
+      }
+      
+      @media print {
+        .chapter-title-page {
+          height: 80vh;
+          background: none;
+          border-radius: 0;
+          margin: 0;
+        }
+      }
+
+      .chapter-title-main {
+        font-size: 28pt;
+        font-weight: bold;
+        margin-bottom: 20mm;
+        color: white;
+      }
+
+      .chapter-title-sub {
+        font-size: 18pt;
+        font-weight: normal;
+        line-height: 1.8;
+        color: white;
+      }
+      
+      @media print {
+        .chapter-title-main,
+        .chapter-title-sub {
+          color: #333;
+        }
+      }
+
+      .diagram-box {
+        border: 2px solid #667eea;
+        border-radius: 8px;
+        padding: 20px;
+        margin: 20px 0;
+        background-color: #f0f4ff;
+        box-shadow: 0 2px 8px rgba(102, 126, 234, 0.1);
+      }
+      
+      @media print {
+        .diagram-box {
+          border: 1px solid #333;
+          border-radius: 0;
+          background-color: #f9f9f9;
+          box-shadow: none;
+        }
+      }
+
+      .diagram-title {
+        font-weight: bold;
+        text-align: center;
+        margin-bottom: 10px;
+        display: block;
+      }
+
+      .flow-diagram {
+        text-align: center;
+        font-weight: bold;
+        font-size: 12pt;
+      }
+
+      table {
+        width: 100%;
+        border-collapse: collapse;
+        margin: 15px 0;
+        font-size: 10pt;
+      }
+
+      th,
+      td {
+        border: 1px solid #999;
+        padding: 8px;
+        text-align: left;
+      }
+
+      th {
+        background-color: #eee;
+        font-weight: bold;
+      }
+
+      .check-list {
+        list-style: none;
+        padding-left: 0;
+      }
+
+      .check-list li {
+        margin-bottom: 5px;
+        padding-left: 25px;
+        position: relative;
+      }
+
+      .check-list li:before {
+        content: '□';
+        position: absolute;
+        left: 0;
+        font-weight: bold;
+      }
+
+      .footer {
+        text-align: center;
+        font-size: 9pt;
+        margin-top: 20mm;
+        color: #666;
+        position: absolute;
+        bottom: 10mm;
+        width: 100%;
+        left: 0;
+      }
+
+      .column-box {
+        border: 2px solid #764ba2;
+        border-radius: 8px;
+        padding: 30px;
+        margin: 40px 0;
+        background-color: #faf5ff;
+        box-shadow: 0 4px 12px rgba(118, 75, 162, 0.1);
+      }
+      
+      @media print {
+        .column-box {
+          border-radius: 0;
+          background-color: #fff;
+          box-shadow: none;
+        }
+      }
+
+      .page-number {
+        text-align: center;
+        font-size: 10pt;
+        margin-top: 10mm;
+        border-top: 1px solid #eee;
+        padding-top: 5mm;
+      }
+      
+      /* Responsive Design */
+      @media screen and (max-width: 768px) {
+        body {
+          padding: 20px 15px;
+        }
+        h1 {
+          font-size: 24pt;
+          margin-top: 30px;
+        }
+        h2 {
+          font-size: 18pt;
+        }
+        h3 {
+          font-size: 14pt;
+        }
+        p {
+          font-size: 11pt;
+        }
+        .cover-subtitle {
+          font-size: 16pt;
+        }
+        .chapter-title-main {
+          font-size: 22pt;
+        }
+        .chapter-title-sub {
+          font-size: 16pt;
+        }
+        table {
+          font-size: 9pt;
+        }
+      }
+    </style>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400&amp;display=swap" rel="stylesheet"><link href="https://fonts.googleapis.com/css2?family=Open%20Sans:wght@400&amp;display=swap" rel="stylesheet"><link href="https://fonts.googleapis.com/css2?family=Google%20Sans:wght@400&amp;display=swap" rel="stylesheet"><link href="https://fonts.googleapis.com/css2?family=Noto%20Sans%20JP:wght@400&amp;display=swap" rel="stylesheet"><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400&amp;display=swap" rel="stylesheet"></head>
+  <body style="">
+    <!-- Cover Page -->
+    <h1>坂本流！！僕はこれでデカくなった<br>バルクアップセミナー！！<br>メニューの作り方編</h1>
+    <div class="cover-subtitle">～デカくなるトレーニングメニューの組み方編～</div>
+
+    <div class="cover-info">
+      <p>講師：坂本陽斗</p>
+      <p>日付：2026年1月17日</p>
+      <p>場所：ゴールドジム本八幡千葉</p>
+    </div>
+
+    <div class="page-break" style="background-color: rgb(0, 0, 0);"></div>
+
+    <!-- Agenda -->
+    <h2 style="background-color: rgb(0, 0, 0);"><span style="color: rgb(255, 255, 255); background-color: rgb(0, 0, 0); font-family: Roboto, sans-serif;">本日の流れ</span></h2>
+    <ul class="toc-list">
+      <li style="background-color: rgb(0, 0, 0);"><span style="color: rgb(255, 255, 255); background-color: rgb(0, 0, 0); font-family: Roboto, sans-serif;">1. POF法で"刺激の取りこぼし"をなくす</span></li>
+      <li style="background-color: rgb(0, 0, 0);"><span style="color: rgb(255, 255, 255); background-color: rgb(0, 0, 0); font-family: Roboto, sans-serif;">2. 姿勢が整うと、効かせられる</span></li>
+      <li style="background-color: rgb(0, 0, 0);"><span style="color: rgb(255, 255, 255); background-color: rgb(0, 0, 0); font-family: Roboto, sans-serif;">3. 身体を変化させる強度とは？</span></li>
+      <li style="background-color: rgb(0, 0, 0);"><span style="color: rgb(255, 255, 255); background-color: rgb(0, 0, 0); font-family: Roboto, sans-serif;">4. 筋肉を成長させるために必要なこと</span></li>
+    </ul>
+
+    <div class="page-break" style="background-color: rgb(0, 0, 0);"></div>
+
+    <!-- Chapter 1 Title -->
+    <div class="chapter-title-page">
+      <div class="chapter-title-main" style="background-color: rgb(0, 0, 0);"><span style="color: rgb(255, 255, 255); background-color: rgb(0, 0, 0); font-family: Roboto, sans-serif;">POF法で"刺激の取りこぼし"をなくす</span></div>
+      <div class="chapter-title-sub"><span style="color: rgb(255, 255, 255); background-color: rgb(0, 0, 0); font-family: Roboto, sans-serif;">種目を"分類"するんじゃない。</span><br style="background-color: rgb(0, 0, 0);"><span style="color: rgb(255, 255, 255); background-color: rgb(0, 0, 0); font-family: Roboto, sans-serif;">筋肉の"働く局面"を揃える。</span></div>
+    </div>
+
+    <div class="page-break" style="background-color: rgb(0, 0, 0);"></div>
+
+    <!-- Chapter 1 Content -->
+    <h2 style="background-color: rgb(0, 0, 0);"><span style="color: rgb(255, 255, 255); background-color: rgb(0, 0, 0); font-family: Roboto, sans-serif;">第1章：POF法で"刺激の取りこぼし"をなくす</span></h2>
+
+    <h3 style="background-color: rgb(0, 0, 0);"><span style="color: rgb(255, 255, 255); background-color: rgb(0, 0, 0); font-family: Roboto, sans-serif;">解説1：POF法とは</span></h3>
+    <p style="background-color: rgb(0, 0, 0);"><span style="color: rgb(255, 255, 255); background-color: rgb(0, 0, 0); font-family: Roboto, sans-serif;">
+      POF法（Positions of
+      Flexion）は、種目を「ミッドレンジ（中間位）」「ストレッチ（伸張位）」「コントラクト（収縮位）」の3つに分けて、同じ部位に別角度の刺激を入れる考え方です。
+    </span></p>
+    <p><span style="color: rgb(255, 255, 255); background-color: rgb(0, 0, 0); font-family: Roboto, sans-serif;">
+      ただ、僕が強調したいのは"分類そのもの"というより、</span><strong style="background-color: rgb(0, 0, 0);"><span style="color: rgb(255, 255, 255); background-color: rgb(0, 0, 0); font-family: Roboto, sans-serif;">筋肉に起きる3つの局面を、1回のトレーニングの中で必ず踏む</span></strong><span style="color: rgb(255, 255, 255); background-color: rgb(0, 0, 0); font-family: Roboto, sans-serif;">って発想です。
+    </span></p>
+    <p style="background-color: rgb(0, 0, 0);"><span style="color: rgb(255, 255, 255); background-color: rgb(0, 0, 0); font-family: Roboto, sans-serif;">
+      たとえば胸。ベンチプレスはミッドレンジ寄りだけど、下ろし切った瞬間はストレッチも強い。ケーブルフライは収縮を取りやすい。つまり、現実のトレーニングは「この種目＝この分類」って割り切れるほど単純じゃない。
+    </span></p>
+    <p style="background-color: rgb(0, 0, 0);"><span style="color: rgb(255, 255, 255); background-color: rgb(0, 0, 0); font-family: Roboto, sans-serif;">だからこそ、メニューを組むときはこう考えるのが強いです：</span></p>
+    <ol>
+      <li style="background-color: rgb(0, 0, 0);"><span style="color: rgb(255, 255, 255); background-color: rgb(0, 0, 0); font-family: Roboto, sans-serif;">"一番重いところ"で戦える種目（高重量の軸）</span></li>
+      <li style="background-color: rgb(0, 0, 0);"><span style="color: rgb(255, 255, 255); background-color: rgb(0, 0, 0); font-family: Roboto, sans-serif;">"伸びたところ"で効かせられる種目（ストレッチ局面）</span></li>
+      <li style="background-color: rgb(0, 0, 0);"><span style="color: rgb(255, 255, 255); background-color: rgb(0, 0, 0); font-family: Roboto, sans-serif;">"縮み切ったところ"で終わらせられる種目（収縮局面）</span></li>
+    </ol>
+    <p style="background-color: rgb(0, 0, 0);"><span style="color: rgb(255, 255, 255); background-color: rgb(0, 0, 0); font-family: Roboto, sans-serif;">この3つを揃えると、狙った筋肉が「効く局面」を丸ごと網羅できます。</span></p>
+
+    <div class="diagram-box">
+      <span style="background-color: rgb(0, 0, 0); color: rgb(255, 255, 255); font-family: Roboto, sans-serif;">[図：POF 3局面のフロー]</span>
+      <div class="flow-diagram"><span style="color: rgb(255, 255, 255); background-color: rgb(0, 0, 0); font-family: Roboto, sans-serif;">
+        伸張位（ストレッチ）</span><br style="background-color: rgb(0, 0, 0);"><span style="color: rgb(255, 255, 255); background-color: rgb(0, 0, 0); font-family: Roboto, sans-serif;">
+        ↓</span><br style="background-color: rgb(0, 0, 0);"><span style="color: rgb(255, 255, 255); background-color: rgb(0, 0, 0); font-family: Roboto, sans-serif;">
+        中間位（ミッドレンジ）</span><br style="background-color: rgb(0, 0, 0);"><span style="color: rgb(255, 255, 255); background-color: rgb(0, 0, 0); font-family: Roboto, sans-serif;">
+        ↓</span><br style="background-color: rgb(0, 0, 0);"><span style="color: rgb(255, 255, 255); background-color: rgb(0, 0, 0); font-family: Roboto, sans-serif;">
+        短縮位（コントラクト）
+      </span></div>
+    </div>
+
+    <h3 style="background-color: rgb(0, 0, 0);"><span style="color: rgb(255, 255, 255); background-color: rgb(0, 0, 0); font-family: Roboto, sans-serif;">解説2："3分類"は便利。でも狙いは"取りこぼしゼロ"</span></h3>
+    <p style="background-color: rgb(0, 0, 0);"><span style="color: rgb(255, 255, 255); background-color: rgb(0, 0, 0); font-family: Roboto, sans-serif;">例：胸（大胸筋）のPOF構成案</span></p>
+
+    <h4 style="background-color: rgb(0, 0, 0);"><span style="color: rgb(255, 255, 255); background-color: rgb(0, 0, 0); font-family: Roboto, sans-serif;">ミッドレンジ種目</span></h4>
+    <p><span style="color: rgb(255, 255, 255); background-color: rgb(0, 0, 0); font-family: Roboto, sans-serif;">ベンチプレス／ダンベルプレス</span><br style="background-color: rgb(0, 0, 0);"><span style="color: rgb(255, 255, 255); background-color: rgb(0, 0, 0); font-family: Roboto, sans-serif;">高重量を扱える、動作の軸となる種目</span></p>
+
+    <h4 style="background-color: rgb(0, 0, 0);"><span style="color: rgb(255, 255, 255); background-color: rgb(0, 0, 0); font-family: Roboto, sans-serif;">ストレッチ種目</span></h4>
+    <p><span style="color: rgb(255, 255, 255); background-color: rgb(0, 0, 0); font-family: Roboto, sans-serif;">ダンベルフライ（深く下ろす）</span><br style="background-color: rgb(0, 0, 0);"><span style="color: rgb(255, 255, 255); background-color: rgb(0, 0, 0); font-family: Roboto, sans-serif;">伸張位で筋肉に負荷をかける</span></p>
+
+    <h4 style="background-color: rgb(0, 0, 0);"><span style="color: rgb(255, 255, 255); background-color: rgb(0, 0, 0); font-family: Roboto, sans-serif;">コントラクト種目</span></h4>
+    <p><span style="color: rgb(255, 255, 255); background-color: rgb(0, 0, 0); font-family: Roboto, sans-serif;">ケーブルフライ（寄せ切る）</span><br style="background-color: rgb(0, 0, 0);"><span style="color: rgb(255, 255, 255); background-color: rgb(0, 0, 0); font-family: Roboto, sans-serif;">収縮位で筋肉を絞り切る</span></p>
+
+    <div class="diagram-box">
+      <span style="background-color: rgb(0, 0, 0); color: rgb(255, 255, 255); font-family: Roboto, sans-serif;">[表：POF構成例]</span>
+      <table>
+        <thead>
+          <tr>
+            <th style="background-color: rgb(0, 0, 0);"><span style="color: rgb(255, 255, 255); background-color: rgb(0, 0, 0); font-family: Roboto, sans-serif;">局面</span></th>
+            <th style="background-color: rgb(0, 0, 0);"><span style="color: rgb(255, 255, 255); background-color: rgb(0, 0, 0); font-family: Roboto, sans-serif;">種目</span></th>
+            <th style="background-color: rgb(0, 0, 0);"><span style="color: rgb(255, 255, 255); background-color: rgb(0, 0, 0); font-family: Roboto, sans-serif;">目的</span></th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td style="background-color: rgb(0, 0, 0);"><span style="color: rgb(255, 255, 255); background-color: rgb(0, 0, 0); font-family: Roboto, sans-serif;">ミッド</span></td>
+            <td style="background-color: rgb(0, 0, 0);"><span style="color: rgb(255, 255, 255); background-color: rgb(0, 0, 0); font-family: Roboto, sans-serif;">ベンチプレス</span></td>
+            <td style="background-color: rgb(0, 0, 0);"><span style="color: rgb(255, 255, 255); background-color: rgb(0, 0, 0); font-family: Roboto, sans-serif;">高重量・動作の軸</span></td>
+          </tr>
+          <tr>
+            <td style="background-color: rgb(0, 0, 0);"><span style="color: rgb(255, 255, 255); background-color: rgb(0, 0, 0); font-family: Roboto, sans-serif;">ストレッチ</span></td>
+            <td style="background-color: rgb(0, 0, 0);"><span style="color: rgb(255, 255, 255); background-color: rgb(0, 0, 0); font-family: Roboto, sans-serif;">ダンベルフライ</span></td>
+            <td style="background-color: rgb(0, 0, 0);"><span style="color: rgb(255, 255, 255); background-color: rgb(0, 0, 0); font-family: Roboto, sans-serif;">伸張位の刺激</span></td>
+          </tr>
+          <tr>
+            <td style="background-color: rgb(0, 0, 0);"><span style="color: rgb(255, 255, 255); background-color: rgb(0, 0, 0); font-family: Roboto, sans-serif;">コントラクト</span></td>
+            <td style="background-color: rgb(0, 0, 0);"><span style="color: rgb(255, 255, 255); background-color: rgb(0, 0, 0); font-family: Roboto, sans-serif;">ケーブルフライ</span></td>
+            <td style="background-color: rgb(0, 0, 0);"><span style="color: rgb(255, 255, 255); background-color: rgb(0, 0, 0); font-family: Roboto, sans-serif;">収縮位の仕上げ</span></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="page-break" style="background-color: rgb(0, 0, 0);"></div>
+
+    <h3 style="background-color: rgb(0, 0, 0);"><span style="color: rgb(255, 255, 255); background-color: rgb(0, 0, 0); font-family: Roboto, sans-serif;">解説3：POFを"メニュー"に落とす手順</span></h3>
+    <p style="background-color: rgb(0, 0, 0);"><span style="color: rgb(255, 255, 255); background-color: rgb(0, 0, 0); font-family: Roboto, sans-serif;">僕のおすすめ手順：</span></p>
+
+    <p><strong style="background-color: rgb(0, 0, 0);"><span style="color: rgb(255, 255, 255); background-color: rgb(0, 0, 0); font-family: Roboto, sans-serif;">① 部位を決める（例：背中）</span></strong></p>
+    <p>
+      <strong style="background-color: rgb(0, 0, 0);"><span style="color: rgb(255, 255, 255); background-color: rgb(0, 0, 0); font-family: Roboto, sans-serif;">② その部位の"軸種目"を1つ決める</span></strong><br style="background-color: rgb(0, 0, 0);"><span style="color: rgb(255, 255, 255); background-color: rgb(0, 0, 0); font-family: Roboto, sans-serif;">
+      背中なら、懸垂・ラットプル・ローイング系。重量が伸びる主役。「効かせる」より「再現性」が大事。
+    </span></p>
+
+    <p>
+      <strong style="background-color: rgb(0, 0, 0);"><span style="color: rgb(255, 255, 255); background-color: rgb(0, 0, 0); font-family: Roboto, sans-serif;">③ ストレッチ局面を補う種目を1つ</span></strong><br style="background-color: rgb(0, 0, 0);"><span style="color: rgb(255, 255, 255); background-color: rgb(0, 0, 0); font-family: Roboto, sans-serif;">
+      背中は"伸びてる感"が出にくい人が多い。伸張で負荷を受けられる角度を探す。
+    </span></p>
+
+    <p>
+      <strong style="background-color: rgb(0, 0, 0);"><span style="color: rgb(255, 255, 255); background-color: rgb(0, 0, 0); font-family: Roboto, sans-serif;">④ コントラクト局面を補う種目を1つ</span></strong><br style="background-color: rgb(0, 0, 0);"><span style="color: rgb(255, 255, 255); background-color: rgb(0, 0, 0); font-family: Roboto, sans-serif;">
+      ケーブルで"肘を引き切って、肩甲骨を寄せ切る"。最後まで終わらせる種目。
+    </span></p>
+
+    <p style="background-color: rgb(0, 0, 0);"><span style="color: rgb(255, 255, 255); background-color: rgb(0, 0, 0); font-family: Roboto, sans-serif;">原則はシンプルに、1部位＝3種目まで。やり込むほど、むしろ減らせます。</span></p>
+
+    <div class="diagram-box">
+      <span style="background-color: rgb(0, 0, 0); color: rgb(255, 255, 255); font-family: Roboto, sans-serif;">[チェックリスト：POFメニューテンプレ]</span>
+      <ul class="check-list">
+        <li style="background-color: rgb(0, 0, 0);"><span style="color: rgb(255, 255, 255); background-color: rgb(0, 0, 0); font-family: Roboto, sans-serif;">①軸（ミッド）＝伸ばす種目（強さ）</span></li>
+        <li style="background-color: rgb(0, 0, 0);"><span style="color: rgb(255, 255, 255); background-color: rgb(0, 0, 0); font-family: Roboto, sans-serif;">②ストレッチ＝取りこぼし回収</span></li>
+        <li style="background-color: rgb(0, 0, 0);"><span style="color: rgb(255, 255, 255); background-color: rgb(0, 0, 0); font-family: Roboto, sans-serif;">③コントラクト＝仕上げ</span></li>
+      </ul>
+      <p style="text-align: center; font-size: 0.9em; margin-top: 10px; background-color: rgb(0, 0, 0);"><span style="color: rgb(255, 255, 255); background-color: rgb(0, 0, 0); font-family: Roboto, sans-serif;">※種目を増やす前に「フォーム再現性」を確保</span></p>
+    </div>
+
+    <div class="page-break" style="background-color: rgb(0, 0, 0);"></div>
+
+    <!-- Chapter 2 Title -->
+    <div class="chapter-title-page">
+      <div class="chapter-title-main"><span style="color: rgb(255, 255, 255); background-color: rgb(0, 0, 0); font-family: Roboto, sans-serif;">第2章</span><br style="background-color: rgb(0, 0, 0);"><span style="color: rgb(255, 255, 255); background-color: rgb(0, 0, 0); font-family: Roboto, sans-serif;">姿勢が整うと、効かせられる</span></div>
+      <div class="chapter-title-sub"><span style="color: rgb(255, 255, 255); background-color: rgb(0, 0, 0); font-family: Roboto, sans-serif;">
+        同じメニューでも、効く人と効かない人がいる。</span><br style="background-color: rgb(0, 0, 0);"><span style="color: rgb(255, 255, 255); background-color: rgb(0, 0, 0); font-family: Roboto, sans-serif;">その差は「根性」じゃなくて、</span><br style="background-color: rgb(0, 0, 0);"><span style="color: rgb(255, 255, 255); background-color: rgb(0, 0, 0); font-family: Roboto, sans-serif;">姿勢と動作の準備で決まる。
+      </span></div>
+    </div>
+
+    <div class="page-break" style="background-color: rgb(0, 0, 0);"></div>
+
+    <!-- Chapter 2 Content -->
+    <h2 style="background-color: rgb(0, 0, 0);"><span style="color: rgb(255, 255, 255); background-color: rgb(0, 0, 0); font-family: Roboto, sans-serif;">第2章：姿勢が整うと、効かせられる</span></h2>
+
+    <h3 style="background-color: rgb(0, 0, 0);"><span style="color: rgb(255, 255, 255); background-color: rgb(0, 0, 0); font-family: Roboto, sans-serif;">解説1：コンディショニング＝筋トレの"前準備"じゃない</span></h3>
+    <p><span style="color: rgb(255, 255, 255); background-color: rgb(0, 0, 0); font-family: Roboto, sans-serif;">
+      コンディショニングって聞くと、「怪我予防のための準備運動」だと思われがちです。でも僕の中では、</span><strong style="background-color: rgb(0, 0, 0);"><span style="color: rgb(255, 255, 255); background-color: rgb(0, 0, 0); font-family: Roboto, sans-serif;">"効かせるための技術"</span></strong><span style="color: rgb(255, 255, 255); background-color: rgb(0, 0, 0); font-family: Roboto, sans-serif;">です。
+    </span></p>
+    <p style="background-color: rgb(0, 0, 0);"><span style="color: rgb(255, 255, 255); background-color: rgb(0, 0, 0); font-family: Roboto, sans-serif;">狙った筋肉に効かない時、フォームを直そうとしても直りません。なぜか。身体がその姿勢を"取れない"から。</span></p>
+    <p><span style="color: rgb(255, 255, 255); background-color: rgb(0, 0, 0); font-family: Roboto, sans-serif;">筋トレで大事なのは「力を出す」以前に、</span><strong style="background-color: rgb(0, 0, 0);"><span style="color: rgb(255, 255, 255); background-color: rgb(0, 0, 0); font-family: Roboto, sans-serif;">力を通す道を作ること</span></strong><span style="color: rgb(255, 255, 255); background-color: rgb(0, 0, 0); font-family: Roboto, sans-serif;">です。</span></p>
+    <p style="background-color: rgb(0, 0, 0);"><span style="color: rgb(255, 255, 255); background-color: rgb(0, 0, 0); font-family: Roboto, sans-serif;">僕が現場で使う考え方は、4ステップで整理できます：</span></p>
+
+    <ol>
+      <li><strong style="background-color: rgb(0, 0, 0);"><span style="color: rgb(255, 255, 255); background-color: rgb(0, 0, 0); font-family: Roboto, sans-serif;">Inhibit（抑制）</span></strong><span style="color: rgb(255, 255, 255); background-color: rgb(0, 0, 0); font-family: Roboto, sans-serif;">：フォームローラー等で過緊張を落とす</span></li>
+      <li><strong style="background-color: rgb(0, 0, 0);"><span style="color: rgb(255, 255, 255); background-color: rgb(0, 0, 0); font-family: Roboto, sans-serif;">Lengthen（伸張）</span></strong><span style="color: rgb(255, 255, 255); background-color: rgb(0, 0, 0); font-family: Roboto, sans-serif;">：ストレッチで可動域の"上限"を作る</span></li>
+      <li><strong style="background-color: rgb(0, 0, 0);"><span style="color: rgb(255, 255, 255); background-color: rgb(0, 0, 0); font-family: Roboto, sans-serif;">Activate（活性）</span></strong><span style="color: rgb(255, 255, 255); background-color: rgb(0, 0, 0); font-family: Roboto, sans-serif;">：狙う筋肉をアイソメトリック等で起こす</span></li>
+      <li><strong style="background-color: rgb(0, 0, 0);"><span style="color: rgb(255, 255, 255); background-color: rgb(0, 0, 0); font-family: Roboto, sans-serif;">Integrate（統合）</span></strong><span style="color: rgb(255, 255, 255); background-color: rgb(0, 0, 0); font-family: Roboto, sans-serif;">：動作に落とし込む（軽い反復で連動）</span></li>
+    </ol>
+
+    <div class="diagram-box">
+      <span style="background-color: rgb(0, 0, 0); color: rgb(255, 255, 255); font-family: Roboto, sans-serif;">[図：コンディショニング4ステップ]</span>
+      <div class="flow-diagram"><span style="color: rgb(255, 255, 255); background-color: rgb(0, 0, 0); font-family: Roboto, sans-serif;">
+        Inhibit（抑制）</span><br style="background-color: rgb(0, 0, 0);"><span style="color: rgb(255, 255, 255); background-color: rgb(0, 0, 0); font-family: Roboto, sans-serif;">
+        ↓</span><br style="background-color: rgb(0, 0, 0);"><span style="color: rgb(255, 255, 255); background-color: rgb(0, 0, 0); font-family: Roboto, sans-serif;">
+        Lengthen（伸張）</span><br style="background-color: rgb(0, 0, 0);"><span style="color: rgb(255, 255, 255); background-color: rgb(0, 0, 0); font-family: Roboto, sans-serif;">
+        ↓</span><br style="background-color: rgb(0, 0, 0);"><span style="color: rgb(255, 255, 255); background-color: rgb(0, 0, 0); font-family: Roboto, sans-serif;">
+        Activate（活性）</span><br style="background-color: rgb(0, 0, 0);"><span style="color: rgb(255, 255, 255); background-color: rgb(0, 0, 0); font-family: Roboto, sans-serif;">
+        ↓</span><br style="background-color: rgb(0, 0, 0);"><span style="color: rgb(255, 255, 255); background-color: rgb(0, 0, 0); font-family: Roboto, sans-serif;">
+        Integrate（統合）</span><br style="background-color: rgb(0, 0, 0);"><span style="color: rgb(255, 255, 255); background-color: rgb(0, 0, 0); font-family: Roboto, sans-serif;">
+        ↓</span><br style="background-color: rgb(0, 0, 0);"><span style="color: rgb(255, 255, 255); background-color: rgb(0, 0, 0); font-family: Roboto, sans-serif;">
+        種目へ
+      </span></div>
+    </div>
+
+    <p style="background-color: rgb(0, 0, 0);"><span style="color: rgb(255, 255, 255); background-color: rgb(0, 0, 0); font-family: Roboto, sans-serif;">
+      大事なのは、コンディショニングを"やった気"で終わらせないこと。最後に必ず、その日のトレーニング動作に繋げる。これが「効かせる身体」を作るコツです。
+    </span></p>
+    <p style="font-size: 0.9em; color: rgb(102, 102, 102); background-color: rgb(0, 0, 0);"><span style="color: rgb(255, 255, 255); background-color: rgb(0, 0, 0); font-family: Roboto, sans-serif;">
+      ※この4ステップは、NASMのCorrective Exercise Continuumでも採用されている方法論です。
+    </span></p>
+
+    <h3 style="background-color: rgb(0, 0, 0);"><span style="color: rgb(255, 255, 255); background-color: rgb(0, 0, 0); font-family: Roboto, sans-serif;">解説2："上半身優先"の理由</span></h3>
+    <p style="background-color: rgb(0, 0, 0);"><span style="color: rgb(255, 255, 255); background-color: rgb(0, 0, 0); font-family: Roboto, sans-serif;">僕がコンディショニングで優先するのは、基本的に上半身です。</span></p>
+    <p style="background-color: rgb(0, 0, 0);"><span style="color: rgb(255, 255, 255); background-color: rgb(0, 0, 0); font-family: Roboto, sans-serif;">理由：上半身の種目は「姿勢が崩れると別の部位が代償しやすい」から。</span></p>
+    <p style="background-color: rgb(0, 0, 0);"><span style="color: rgb(255, 255, 255); background-color: rgb(0, 0, 0); font-family: Roboto, sans-serif;">よくある代償：</span></p>
+    <ul>
+      <li style="background-color: rgb(0, 0, 0);"><span style="color: rgb(255, 255, 255); background-color: rgb(0, 0, 0); font-family: Roboto, sans-serif;">胸を狙ってるのに肩が痛い</span></li>
+      <li style="background-color: rgb(0, 0, 0);"><span style="color: rgb(255, 255, 255); background-color: rgb(0, 0, 0); font-family: Roboto, sans-serif;">背中を狙ってるのに腕パン</span></li>
+    </ul>
+    <p style="background-color: rgb(0, 0, 0);"><span style="color: rgb(255, 255, 255); background-color: rgb(0, 0, 0); font-family: Roboto, sans-serif;">これは努力不足じゃなくて、肩甲骨と肋骨、骨盤の位置関係が崩れてることが多い。</span></p>
+
+    <div class="diagram-box">
+      <span style="background-color: rgb(0, 0, 0); color: rgb(255, 255, 255); font-family: Roboto, sans-serif;">[表：代償動作の例]</span>
+      <table>
+        <thead>
+          <tr>
+            <th style="background-color: rgb(0, 0, 0);"><span style="color: rgb(255, 255, 255); background-color: rgb(0, 0, 0); font-family: Roboto, sans-serif;">種目</span></th>
+            <th style="background-color: rgb(0, 0, 0);"><span style="color: rgb(255, 255, 255); background-color: rgb(0, 0, 0); font-family: Roboto, sans-serif;">代償パターン</span></th>
+            <th style="background-color: rgb(0, 0, 0);"><span style="color: rgb(255, 255, 255); background-color: rgb(0, 0, 0); font-family: Roboto, sans-serif;">原因</span></th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td style="background-color: rgb(0, 0, 0);"><span style="color: rgb(255, 255, 255); background-color: rgb(0, 0, 0); font-family: Roboto, sans-serif;">胸トレ</span></td>
+            <td style="background-color: rgb(0, 0, 0);"><span style="color: rgb(255, 255, 255); background-color: rgb(0, 0, 0); font-family: Roboto, sans-serif;">肩前部が主役に</span></td>
+            <td style="background-color: rgb(0, 0, 0);"><span style="color: rgb(255, 255, 255); background-color: rgb(0, 0, 0); font-family: Roboto, sans-serif;">肩甲骨が前に出る</span></td>
+          </tr>
+          <tr>
+            <td style="background-color: rgb(0, 0, 0);"><span style="color: rgb(255, 255, 255); background-color: rgb(0, 0, 0); font-family: Roboto, sans-serif;">背中トレ</span></td>
+            <td style="background-color: rgb(0, 0, 0);"><span style="color: rgb(255, 255, 255); background-color: rgb(0, 0, 0); font-family: Roboto, sans-serif;">腕・僧帽筋上部が主役に</span></td>
+            <td style="background-color: rgb(0, 0, 0);"><span style="color: rgb(255, 255, 255); background-color: rgb(0, 0, 0); font-family: Roboto, sans-serif;">肩甲骨が動かない</span></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <p style="background-color: rgb(0, 0, 0);"><span style="color: rgb(255, 255, 255); background-color: rgb(0, 0, 0); font-family: Roboto, sans-serif;">上半身が整うと：</span></p>
+    <ul>
+      <li style="background-color: rgb(0, 0, 0);"><span style="color: rgb(255, 255, 255); background-color: rgb(0, 0, 0); font-family: Roboto, sans-serif;">肩甲骨が動く → 背中に入る</span></li>
+      <li style="background-color: rgb(0, 0, 0);"><span style="color: rgb(255, 255, 255); background-color: rgb(0, 0, 0); font-family: Roboto, sans-serif;">肋骨が落ちる → 胸が使える</span></li>
+      <li style="background-color: rgb(0, 0, 0);"><span style="color: rgb(255, 255, 255); background-color: rgb(0, 0, 0); font-family: Roboto, sans-serif;">プレスもプルも「押す・引く」が素直になる</span></li>
+    </ul>
+    <p style="background-color: rgb(0, 0, 0);"><span style="color: rgb(255, 255, 255); background-color: rgb(0, 0, 0); font-family: Roboto, sans-serif;">
+      研究でも、フォームローリングは可動域改善、回復促進、パフォーマンス低下を起こしにくい可能性が示されています（システマティックレビュー、2020）。
+    </span></p>
+
+    <div class="page-break" style="background-color: rgb(0, 0, 0);"></div>
+
+    <h3 style="background-color: rgb(0, 0, 0);"><span style="color: rgb(255, 255, 255); background-color: rgb(0, 0, 0); font-family: Roboto, sans-serif;">解説3：硬いポイントと実際の当て方</span></h3>
+    <p style="background-color: rgb(0, 0, 0);"><span style="color: rgb(255, 255, 255); background-color: rgb(0, 0, 0); font-family: Roboto, sans-serif;">僕が特に重視する"硬いポイント"：</span></p>
+
+    <p>
+      <strong style="background-color: rgb(0, 0, 0);"><span style="color: rgb(255, 255, 255); background-color: rgb(0, 0, 0); font-family: Roboto, sans-serif;">1. 前腕（腕橈骨筋）</span></strong><br style="background-color: rgb(0, 0, 0);"><span style="color: rgb(255, 255, 255); background-color: rgb(0, 0, 0); font-family: Roboto, sans-serif;">
+      → グリップが強くなりすぎると、背中・胸に入らない
+    </span></p>
+
+    <p>
+      <strong style="background-color: rgb(0, 0, 0);"><span style="color: rgb(255, 255, 255); background-color: rgb(0, 0, 0); font-family: Roboto, sans-serif;">2. 棘下筋（肩後面）</span></strong><br style="background-color: rgb(0, 0, 0);"><span style="color: rgb(255, 255, 255); background-color: rgb(0, 0, 0); font-family: Roboto, sans-serif;">
+      → 肩関節の安定に必須。ここが硬いと肩が前に出る
+    </span></p>
+
+    <p>
+      <strong style="background-color: rgb(0, 0, 0);"><span style="color: rgb(255, 255, 255); background-color: rgb(0, 0, 0); font-family: Roboto, sans-serif;">3. 前鋸筋（脇腹）</span></strong><br style="background-color: rgb(0, 0, 0);"><span style="color: rgb(255, 255, 255); background-color: rgb(0, 0, 0); font-family: Roboto, sans-serif;">
+      → 肩甲骨を前方に送る筋肉。プレス系で重要
+    </span></p>
+
+    <p>
+      <strong style="background-color: rgb(0, 0, 0);"><span style="color: rgb(255, 255, 255); background-color: rgb(0, 0, 0); font-family: Roboto, sans-serif;">4. 僧帽筋下部・広背筋下部</span></strong><br style="background-color: rgb(0, 0, 0);"><span style="color: rgb(255, 255, 255); background-color: rgb(0, 0, 0); font-family: Roboto, sans-serif;">
+      → 肩甲骨を下げる・引き下げる。プル系の土台
+    </span></p>
+
+    <p><strong style="background-color: rgb(0, 0, 0);"><span style="color: rgb(255, 255, 255); background-color: rgb(0, 0, 0); font-family: Roboto, sans-serif;">実際の当て方：</span></strong></p>
+    <ul>
+      <li style="background-color: rgb(0, 0, 0);"><span style="color: rgb(255, 255, 255); background-color: rgb(0, 0, 0); font-family: Roboto, sans-serif;">フォームローラー：30秒〜1分、痛みが「7/10」程度で</span></li>
+      <li style="background-color: rgb(0, 0, 0);"><span style="color: rgb(255, 255, 255); background-color: rgb(0, 0, 0); font-family: Roboto, sans-serif;">ストレッチ：20〜30秒、呼吸を止めない</span></li>
+      <li style="background-color: rgb(0, 0, 0);"><span style="color: rgb(255, 255, 255); background-color: rgb(0, 0, 0); font-family: Roboto, sans-serif;">アクティベーション：10秒×3セット、軽い収縮</span></li>
+      <li style="background-color: rgb(0, 0, 0);"><span style="color: rgb(255, 255, 255); background-color: rgb(0, 0, 0); font-family: Roboto, sans-serif;">統合：その日の種目の軽い反復（ウォームアップセットで確認）</span></li>
+    </ul>
+
+    <p style="background-color: rgb(0, 0, 0);"><span style="color: rgb(255, 255, 255); background-color: rgb(0, 0, 0); font-family: Roboto, sans-serif;">上半身が整うと、POFの3局面も感じやすくなって、メニューが生きます。</span></p>
+
+    <div class="page-break" style="background-color: rgb(0, 0, 0);"></div>
+
+    <!-- Column -->
+    <div class="column-box">
+      <h2 style="margin-top: 0px; border-bottom: none; background-color: rgb(0, 0, 0);"><span style="color: rgb(255, 255, 255); background-color: rgb(0, 0, 0); font-family: Roboto, sans-serif;">コラム：知っておきたいトレーニング用語集</span></h2>
+
+      <h4 style="background-color: rgb(0, 0, 0);"><span style="color: rgb(255, 255, 255); background-color: rgb(0, 0, 0); font-family: Roboto, sans-serif;">【1RM（One Repetition Maximum）】</span></h4>
+      <p><span style="color: rgb(255, 255, 255); background-color: rgb(0, 0, 0); font-family: Roboto, sans-serif;">
+        1回だけ挙上できる最大重量。トレーニング強度を決める基準。</span><br style="background-color: rgb(0, 0, 0);"><span style="color: rgb(255, 255, 255); background-color: rgb(0, 0, 0); font-family: Roboto, sans-serif;">例：ベンチプレス1RM = 100kg
+        の人が、80kgで行う場合は「80%1RM」
+      </span></p>
+
+      <h4 style="background-color: rgb(0, 0, 0);"><span style="color: rgb(255, 255, 255); background-color: rgb(0, 0, 0); font-family: Roboto, sans-serif;">【POF法（Position of Flexion）】</span></h4>
+      <p style="background-color: rgb(0, 0, 0);"><span style="color: rgb(255, 255, 255); background-color: rgb(0, 0, 0); font-family: Roboto, sans-serif;">
+        筋肉の「働く局面」を3つ（ミッド・ストレッチ・コントラクト）に分けて、各局面をカバーする種目を組み合わせるメニュー構成法。
+      </span></p>
+
+      <h4 style="background-color: rgb(0, 0, 0);"><span style="color: rgb(255, 255, 255); background-color: rgb(0, 0, 0); font-family: Roboto, sans-serif;">【High Energy Flux】</span></h4>
+      <p style="background-color: rgb(0, 0, 0);"><span style="color: rgb(255, 255, 255); background-color: rgb(0, 0, 0); font-family: Roboto, sans-serif;">
+        カロリー摂取と消費の両方を高く保つ方法。「食べる量を増やし、動く量も増やす」ことで、代謝を活発に保ちながら体重をコントロール。
+      </span></p>
+
+      <h4 style="background-color: rgb(0, 0, 0);"><span style="color: rgb(255, 255, 255); background-color: rgb(0, 0, 0); font-family: Roboto, sans-serif;">【PFCバランス】</span></h4>
+      <p><span style="color: rgb(255, 255, 255); background-color: rgb(0, 0, 0); font-family: Roboto, sans-serif;">
+        Protein（タンパク質）、Fat（脂質）、Carbohydrate（炭水化物）の摂取比率。</span><br style="background-color: rgb(0, 0, 0);"><span style="color: rgb(255, 255, 255); background-color: rgb(0, 0, 0); font-family: Roboto, sans-serif;">一般的：C6:P2:F2</span><br style="background-color: rgb(0, 0, 0);"><span style="color: rgb(255, 255, 255); background-color: rgb(0, 0, 0); font-family: Roboto, sans-serif;">ボディビルダー：C4:P4:F2（タンパク質優先）
+      </span></p>
+
+      <h4 style="background-color: rgb(0, 0, 0);"><span style="color: rgb(255, 255, 255); background-color: rgb(0, 0, 0); font-family: Roboto, sans-serif;">【コンディショニング】</span></h4>
+      <p><span style="color: rgb(255, 255, 255); background-color: rgb(0, 0, 0); font-family: Roboto, sans-serif;">
+        トレーニング効果を最大化するための身体の準備。</span><br style="background-color: rgb(0, 0, 0);"><span style="color: rgb(255, 255, 255); background-color: rgb(0, 0, 0); font-family: Roboto, sans-serif;">Inhibit（抑制）→ Lengthen（伸張）→ Activate（活性）→
+        Integrate（統合）の4ステップ。
+      </span></p>
+
+      <h4 style="background-color: rgb(0, 0, 0);"><span style="color: rgb(255, 255, 255); background-color: rgb(0, 0, 0); font-family: Roboto, sans-serif;">【%1RM】</span></h4>
+      <p><span style="color: rgb(255, 255, 255); background-color: rgb(0, 0, 0); font-family: Roboto, sans-serif;">
+        1RMに対する重量の割合。目的に応じて設定。</span><br style="background-color: rgb(0, 0, 0);"><span style="color: rgb(255, 255, 255); background-color: rgb(0, 0, 0); font-family: Roboto, sans-serif;">- 筋力向上：85%以上（1-5回）</span><br style="background-color: rgb(0, 0, 0);"><span style="color: rgb(255, 255, 255); background-color: rgb(0, 0, 0); font-family: Roboto, sans-serif;">- 筋肥大：67-85%（6-12回）</span><br style="background-color: rgb(0, 0, 0);"><span style="color: rgb(255, 255, 255); background-color: rgb(0, 0, 0); font-family: Roboto, sans-serif;">-
+        筋持久力：67%以下（15回以上）
+      </span></p>
+
+      <h4 style="background-color: rgb(0, 0, 0);"><span style="color: rgb(255, 255, 255); background-color: rgb(0, 0, 0); font-family: Roboto, sans-serif;">【メカニカルテンション】</span></h4>
+      <p style="background-color: rgb(0, 0, 0);"><span style="color: rgb(255, 255, 255); background-color: rgb(0, 0, 0); font-family: Roboto, sans-serif;">筋肉が力を発揮する際の張力。筋肥大の主要因。</span></p>
+
+      <h4 style="background-color: rgb(0, 0, 0);"><span style="color: rgb(255, 255, 255); background-color: rgb(0, 0, 0); font-family: Roboto, sans-serif;">【代謝ストレス】</span></h4>
+      <p style="background-color: rgb(0, 0, 0);"><span style="color: rgb(255, 255, 255); background-color: rgb(0, 0, 0); font-family: Roboto, sans-serif;">筋肉内の代謝物（乳酸等）の蓄積による刺激。パンプ感に関連。</span></p>
+
+      <h4 style="background-color: rgb(0, 0, 0);"><span style="color: rgb(255, 255, 255); background-color: rgb(0, 0, 0); font-family: Roboto, sans-serif;">【筋損傷】</span></h4>
+      <p style="background-color: rgb(0, 0, 0);"><span style="color: rgb(255, 255, 255); background-color: rgb(0, 0, 0); font-family: Roboto, sans-serif;">トレーニングによる微細な筋繊維の損傷。回復過程で筋肥大が起こる。</span></p>
+    </div>
+
+    <div class="page-break" style="background-color: rgb(0, 0, 0);"></div>
+
+    <!-- Chapter 3 Title -->
+    <div class="chapter-title-page">
+      <div class="chapter-title-main"><span style="color: rgb(255, 255, 255); background-color: rgb(0, 0, 0); font-family: Roboto, sans-serif;">第3章</span><br style="background-color: rgb(0, 0, 0);"><span style="color: rgb(255, 255, 255); background-color: rgb(0, 0, 0); font-family: Roboto, sans-serif;">身体を変化させる強度とは？</span></div>
+      <div class="chapter-title-sub"><span style="color: rgb(255, 255, 255); background-color: rgb(0, 0, 0); font-family: Roboto, sans-serif;">%1RMは"目安"。</span><br style="background-color: rgb(0, 0, 0);"><span style="color: rgb(255, 255, 255); background-color: rgb(0, 0, 0); font-family: Roboto, sans-serif;">本当に大事なのは、あなたが感じる"痛み"（challenge）。</span></div>
+    </div>
+
+    <div class="page-break" style="background-color: rgb(0, 0, 0);"></div>
+
+    <!-- Chapter 3 Content -->
+    <h2 style="background-color: rgb(0, 0, 0);"><span style="color: rgb(255, 255, 255); background-color: rgb(0, 0, 0); font-family: Roboto, sans-serif;">第3章：身体を変化させる強度とは？</span></h2>
+
+    <h3 style="background-color: rgb(0, 0, 0);"><span style="color: rgb(255, 255, 255); background-color: rgb(0, 0, 0); font-family: Roboto, sans-serif;">解説1：強度の基礎知識</span></h3>
+    <p style="background-color: rgb(0, 0, 0);"><span style="color: rgb(255, 255, 255); background-color: rgb(0, 0, 0); font-family: Roboto, sans-serif;">トレーニング強度は、%1RM（最大挙上重量に対する割合）で定義されます。</span></p>
+    <p style="background-color: rgb(0, 0, 0);"><span style="color: rgb(255, 255, 255); background-color: rgb(0, 0, 0); font-family: Roboto, sans-serif;">NSCA推奨の目安：</span></p>
+
+    <div class="diagram-box">
+      <span style="background-color: rgb(0, 0, 0); color: rgb(255, 255, 255); font-family: Roboto, sans-serif;">[表：強度・反復回数・効果の対応]</span>
+      <table>
+        <thead>
+          <tr>
+            <th style="background-color: rgb(0, 0, 0);"><span style="color: rgb(255, 255, 255); background-color: rgb(0, 0, 0); font-family: Roboto, sans-serif;">目的</span></th>
+            <th style="background-color: rgb(0, 0, 0);"><span style="color: rgb(255, 255, 255); background-color: rgb(0, 0, 0); font-family: Roboto, sans-serif;">%1RM</span></th>
+            <th style="background-color: rgb(0, 0, 0);"><span style="color: rgb(255, 255, 255); background-color: rgb(0, 0, 0); font-family: Roboto, sans-serif;">反復回数</span></th>
+            <th style="background-color: rgb(0, 0, 0);"><span style="color: rgb(255, 255, 255); background-color: rgb(0, 0, 0); font-family: Roboto, sans-serif;">セット数</span></th>
+            <th style="background-color: rgb(0, 0, 0);"><span style="color: rgb(255, 255, 255); background-color: rgb(0, 0, 0); font-family: Roboto, sans-serif;">休憩</span></th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td style="background-color: rgb(0, 0, 0);"><span style="color: rgb(255, 255, 255); background-color: rgb(0, 0, 0); font-family: Roboto, sans-serif;">筋力向上</span></td>
+            <td style="background-color: rgb(0, 0, 0);"><span style="color: rgb(255, 255, 255); background-color: rgb(0, 0, 0); font-family: Roboto, sans-serif;">85%以上</span></td>
+            <td style="background-color: rgb(0, 0, 0);"><span style="color: rgb(255, 255, 255); background-color: rgb(0, 0, 0); font-family: Roboto, sans-serif;">1-5回</span></td>
+            <td style="background-color: rgb(0, 0, 0);"><span style="color: rgb(255, 255, 255); background-color: rgb(0, 0, 0); font-family: Roboto, sans-serif;">3-5</span></td>
+            <td style="background-color: rgb(0, 0, 0);"><span style="color: rgb(255, 255, 255); background-color: rgb(0, 0, 0); font-family: Roboto, sans-serif;">3-5分</span></td>
+          </tr>
+          <tr>
+            <td style="background-color: rgb(0, 0, 0);"><span style="color: rgb(255, 255, 255); background-color: rgb(0, 0, 0); font-family: Roboto, sans-serif;">筋肥大</span></td>
+            <td style="background-color: rgb(0, 0, 0);"><span style="color: rgb(255, 255, 255); background-color: rgb(0, 0, 0); font-family: Roboto, sans-serif;">67-85%</span></td>
+            <td style="background-color: rgb(0, 0, 0);"><span style="color: rgb(255, 255, 255); background-color: rgb(0, 0, 0); font-family: Roboto, sans-serif;">6-12回</span></td>
+            <td style="background-color: rgb(0, 0, 0);"><span style="color: rgb(255, 255, 255); background-color: rgb(0, 0, 0); font-family: Roboto, sans-serif;">3-5</span></td>
+            <td style="background-color: rgb(0, 0, 0);"><span style="color: rgb(255, 255, 255); background-color: rgb(0, 0, 0); font-family: Roboto, sans-serif;">1-2分</span></td>
+          </tr>
+          <tr>
+            <td style="background-color: rgb(0, 0, 0);"><span style="color: rgb(255, 255, 255); background-color: rgb(0, 0, 0); font-family: Roboto, sans-serif;">筋持久力</span></td>
+            <td style="background-color: rgb(0, 0, 0);"><span style="color: rgb(255, 255, 255); background-color: rgb(0, 0, 0); font-family: Roboto, sans-serif;">67%以下</span></td>
+            <td style="background-color: rgb(0, 0, 0);"><span style="color: rgb(255, 255, 255); background-color: rgb(0, 0, 0); font-family: Roboto, sans-serif;">15回以上</span></td>
+            <td style="background-color: rgb(0, 0, 0);"><span style="color: rgb(255, 255, 255); background-color: rgb(0, 0, 0); font-family: Roboto, sans-serif;">2-3</span></td>
+            <td style="background-color: rgb(0, 0, 0);"><span style="color: rgb(255, 255, 255); background-color: rgb(0, 0, 0); font-family: Roboto, sans-serif;">30秒-1分</span></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <p style="background-color: rgb(0, 0, 0);"><span style="color: rgb(255, 255, 255); background-color: rgb(0, 0, 0); font-family: Roboto, sans-serif;">でも、これはあくまで"目安"です。</span></p>
+    <p style="background-color: rgb(0, 0, 0);"><span style="color: rgb(255, 255, 255); background-color: rgb(0, 0, 0); font-family: Roboto, sans-serif;">重要なのは：</span></p>
+    <ul>
+      <li style="background-color: rgb(0, 0, 0);"><span style="color: rgb(255, 255, 255); background-color: rgb(0, 0, 0); font-family: Roboto, sans-serif;">同じ%1RMでも、その日の体調で感じる強度は変わる</span></li>
+      <li style="background-color: rgb(0, 0, 0);"><span style="color: rgb(255, 255, 255); background-color: rgb(0, 0, 0); font-family: Roboto, sans-serif;">種目によっても、感じる強度は違う</span></li>
+      <li style="background-color: rgb(0, 0, 0);"><span style="color: rgb(255, 255, 255); background-color: rgb(0, 0, 0); font-family: Roboto, sans-serif;">数字に縛られすぎると、本当に必要な刺激を見逃す</span></li>
+    </ul>
+
+    <h3 style="background-color: rgb(0, 0, 0);"><span style="color: rgb(255, 255, 255); background-color: rgb(0, 0, 0); font-family: Roboto, sans-serif;">解説2:坂本流の強度観</span></h3>
+    <p><span style="color: rgb(255, 255, 255); background-color: rgb(0, 0, 0); font-family: Roboto, sans-serif;">僕の考え方：</span><strong style="background-color: rgb(0, 0, 0);"><span style="color: rgb(255, 255, 255); background-color: rgb(0, 0, 0); font-family: Roboto, sans-serif;">全強度を使う</span></strong></p>
+
+    <p>
+      <strong style="background-color: rgb(0, 0, 0);"><span style="color: rgb(255, 255, 255); background-color: rgb(0, 0, 0); font-family: Roboto, sans-serif;">高強度（85%以上）：</span></strong><br style="background-color: rgb(0, 0, 0);"><span style="color: rgb(255, 255, 255); background-color: rgb(0, 0, 0); font-family: Roboto, sans-serif;">
+      - 神経系を鍛える</span><br style="background-color: rgb(0, 0, 0);"><span style="color: rgb(255, 255, 255); background-color: rgb(0, 0, 0); font-family: Roboto, sans-serif;">
+      - 動作パターンを強化</span><br style="background-color: rgb(0, 0, 0);"><span style="color: rgb(255, 255, 255); background-color: rgb(0, 0, 0); font-family: Roboto, sans-serif;">
+      - 週1-2回
+    </span></p>
+
+    <p>
+      <strong style="background-color: rgb(0, 0, 0);"><span style="color: rgb(255, 255, 255); background-color: rgb(0, 0, 0); font-family: Roboto, sans-serif;">中強度（67-85%）：</span></strong><br style="background-color: rgb(0, 0, 0);"><span style="color: rgb(255, 255, 255); background-color: rgb(0, 0, 0); font-family: Roboto, sans-serif;">
+      - 筋肥大のメイン</span><br style="background-color: rgb(0, 0, 0);"><span style="color: rgb(255, 255, 255); background-color: rgb(0, 0, 0); font-family: Roboto, sans-serif;">
+      - ボリュームを稼ぐ</span><br style="background-color: rgb(0, 0, 0);"><span style="color: rgb(255, 255, 255); background-color: rgb(0, 0, 0); font-family: Roboto, sans-serif;">
+      - 週2-3回
+    </span></p>
+
+    <p>
+      <strong style="background-color: rgb(0, 0, 0);"><span style="color: rgb(255, 255, 255); background-color: rgb(0, 0, 0); font-family: Roboto, sans-serif;">低強度（67%以下）：</span></strong><br style="background-color: rgb(0, 0, 0);"><span style="color: rgb(255, 255, 255); background-color: rgb(0, 0, 0); font-family: Roboto, sans-serif;">
+      - 毛細血管密度向上</span><br style="background-color: rgb(0, 0, 0);"><span style="color: rgb(255, 255, 255); background-color: rgb(0, 0, 0); font-family: Roboto, sans-serif;">
+      - 乳酸耐性</span><br style="background-color: rgb(0, 0, 0);"><span style="color: rgb(255, 255, 255); background-color: rgb(0, 0, 0); font-family: Roboto, sans-serif;">
+      - 技術練習・回復促進
+    </span></p>
+
+    <p>
+      <strong style="background-color: rgb(0, 0, 0);"><span style="color: rgb(255, 255, 255); background-color: rgb(0, 0, 0); font-family: Roboto, sans-serif;">数字より感覚：</span></strong><br style="background-color: rgb(0, 0, 0);"><span style="color: rgb(255, 255, 255); background-color: rgb(0, 0, 0); font-family: Roboto, sans-serif;">
+      僕が重視するのは「痛い（challenging）」をどこで感じるか。
+    </span></p>
+
+    <p><strong style="background-color: rgb(0, 0, 0);"><span style="color: rgb(255, 255, 255); background-color: rgb(0, 0, 0); font-family: Roboto, sans-serif;">良い痛み：</span></strong></p>
+    <ul>
+      <li style="background-color: rgb(0, 0, 0);"><span style="color: rgb(255, 255, 255); background-color: rgb(0, 0, 0); font-family: Roboto, sans-serif;">狙った筋肉が熱くなる</span></li>
+      <li style="background-color: rgb(0, 0, 0);"><span style="color: rgb(255, 255, 255); background-color: rgb(0, 0, 0); font-family: Roboto, sans-serif;">最後の数レップで「もう無理」</span></li>
+      <li style="background-color: rgb(0, 0, 0);"><span style="color: rgb(255, 255, 255); background-color: rgb(0, 0, 0); font-family: Roboto, sans-serif;">翌日〜翌々日に適度な筋肉痛</span></li>
+    </ul>
+
+    <p><strong style="background-color: rgb(0, 0, 0);"><span style="color: rgb(255, 255, 255); background-color: rgb(0, 0, 0); font-family: Roboto, sans-serif;">悪い痛み：</span></strong></p>
+    <ul>
+      <li style="background-color: rgb(0, 0, 0);"><span style="color: rgb(255, 255, 255); background-color: rgb(0, 0, 0); font-family: Roboto, sans-serif;">関節が痛い</span></li>
+      <li style="background-color: rgb(0, 0, 0);"><span style="color: rgb(255, 255, 255); background-color: rgb(0, 0, 0); font-family: Roboto, sans-serif;">別の部位が先に疲れる</span></li>
+      <li style="background-color: rgb(0, 0, 0);"><span style="color: rgb(255, 255, 255); background-color: rgb(0, 0, 0); font-family: Roboto, sans-serif;">フォームが崩れてでも挙げている</span></li>
+    </ul>
+
+    <div class="diagram-box">
+      <span style="background-color: rgb(0, 0, 0); color: rgb(255, 255, 255); font-family: Roboto, sans-serif;">[チェックリスト：坂本流強度チェック]</span>
+      <ul class="check-list">
+        <li style="background-color: rgb(0, 0, 0);"><span style="color: rgb(255, 255, 255); background-color: rgb(0, 0, 0); font-family: Roboto, sans-serif;">狙った筋肉に効いている実感がある</span></li>
+        <li style="background-color: rgb(0, 0, 0);"><span style="color: rgb(255, 255, 255); background-color: rgb(0, 0, 0); font-family: Roboto, sans-serif;">フォームを保ったまま限界まで追い込める</span></li>
+        <li style="background-color: rgb(0, 0, 0);"><span style="color: rgb(255, 255, 255); background-color: rgb(0, 0, 0); font-family: Roboto, sans-serif;">次のセットも同じ質で遂行できる</span></li>
+        <li style="background-color: rgb(0, 0, 0);"><span style="color: rgb(255, 255, 255); background-color: rgb(0, 0, 0); font-family: Roboto, sans-serif;">週単位で見て、回復が間に合っている</span></li>
+        <li style="background-color: rgb(0, 0, 0);"><span style="color: rgb(255, 255, 255); background-color: rgb(0, 0, 0); font-family: Roboto, sans-serif;">記録（重量・回数）が伸びている</span></li>
+      </ul>
+    </div>
+
+    <p style="background-color: rgb(0, 0, 0);"><span style="color: rgb(255, 255, 255); background-color: rgb(0, 0, 0); font-family: Roboto, sans-serif;">%1RMは道具。使いこなすのはあなたの感覚です。</span></p>
+
+    <div class="page-break" style="background-color: rgb(0, 0, 0);"></div>
+
+    <!-- Chapter 4 Title -->
+    <div class="chapter-title-page">
+      <div class="chapter-title-main"><span style="color: rgb(255, 255, 255); background-color: rgb(0, 0, 0); font-family: Roboto, sans-serif;">第4章</span><br style="background-color: rgb(0, 0, 0);"><span style="color: rgb(255, 255, 255); background-color: rgb(0, 0, 0); font-family: Roboto, sans-serif;">筋肉を成長させるために必要なこと</span></div>
+      <div class="chapter-title-sub"><span style="color: rgb(255, 255, 255); background-color: rgb(0, 0, 0); font-family: Roboto, sans-serif;">筋肉は"やればデカくなる"わけじゃない。</span><br style="background-color: rgb(0, 0, 0);"><span style="color: rgb(255, 255, 255); background-color: rgb(0, 0, 0); font-family: Roboto, sans-serif;">条件を揃えて、初めて応える。</span></div>
+    </div>
+
+    <div class="page-break" style="background-color: rgb(0, 0, 0);"></div>
+
+    <!-- Chapter 4 Content -->
+    <h2 style="background-color: rgb(0, 0, 0);"><span style="color: rgb(255, 255, 255); background-color: rgb(0, 0, 0); font-family: Roboto, sans-serif;">第4章：筋肉を成長させるために必要なこと</span></h2>
+
+    <h3 style="background-color: rgb(0, 0, 0);"><span style="color: rgb(255, 255, 255); background-color: rgb(0, 0, 0); font-family: Roboto, sans-serif;">解説1：筋肥大の3条件</span></h3>
+    <p style="background-color: rgb(0, 0, 0);"><span style="color: rgb(255, 255, 255); background-color: rgb(0, 0, 0); font-family: Roboto, sans-serif;">筋肉が成長するには、3つの条件を満たす必要があります。</span></p>
+
+    <p>
+      <strong style="background-color: rgb(0, 0, 0);"><span style="color: rgb(255, 255, 255); background-color: rgb(0, 0, 0); font-family: Roboto, sans-serif;">1. メカニカルテンション（機械的張力）</span></strong><br style="background-color: rgb(0, 0, 0);"><span style="color: rgb(255, 255, 255); background-color: rgb(0, 0, 0); font-family: Roboto, sans-serif;">
+      筋肉が力を発揮する際の張力。</span><br style="background-color: rgb(0, 0, 0);"><span style="color: rgb(255, 255, 255); background-color: rgb(0, 0, 0); font-family: Roboto, sans-serif;">
+      → 高重量トレーニング、POF法での全局面刺激
+    </span></p>
+
+    <p>
+      <strong style="background-color: rgb(0, 0, 0);"><span style="color: rgb(255, 255, 255); background-color: rgb(0, 0, 0); font-family: Roboto, sans-serif;">2. 代謝ストレス</span></strong><br style="background-color: rgb(0, 0, 0);"><span style="color: rgb(255, 255, 255); background-color: rgb(0, 0, 0); font-family: Roboto, sans-serif;">
+      筋肉内の代謝物（乳酸等）の蓄積。</span><br style="background-color: rgb(0, 0, 0);"><span style="color: rgb(255, 255, 255); background-color: rgb(0, 0, 0); font-family: Roboto, sans-serif;">
+      → 中〜高回数、短い休憩、パンプを意識
+    </span></p>
+
+    <p>
+      <strong style="background-color: rgb(0, 0, 0);"><span style="color: rgb(255, 255, 255); background-color: rgb(0, 0, 0); font-family: Roboto, sans-serif;">3. 筋損傷</span></strong><br style="background-color: rgb(0, 0, 0);"><span style="color: rgb(255, 255, 255); background-color: rgb(0, 0, 0); font-family: Roboto, sans-serif;">
+      トレーニングによる微細な筋繊維の損傷。</span><br style="background-color: rgb(0, 0, 0);"><span style="color: rgb(255, 255, 255); background-color: rgb(0, 0, 0); font-family: Roboto, sans-serif;">
+      → ネガティブ動作、ストレッチ種目
+    </span></p>
+
+    <div class="diagram-box">
+      <span style="background-color: rgb(0, 0, 0); color: rgb(255, 255, 255); font-family: Roboto, sans-serif;">[図：筋肥大の3条件]</span>
+      <div class="flow-diagram"><span style="color: rgb(255, 255, 255); background-color: rgb(0, 0, 0); font-family: Roboto, sans-serif;">
+        メカニカルテンション</span><br style="background-color: rgb(0, 0, 0);"><span style="color: rgb(255, 255, 255); background-color: rgb(0, 0, 0); font-family: Roboto, sans-serif;">
+        ↓</span><br style="background-color: rgb(0, 0, 0);"><span style="color: rgb(255, 255, 255); background-color: rgb(0, 0, 0); font-family: Roboto, sans-serif;">
+        代謝ストレス ←→ 筋損傷</span><br style="background-color: rgb(0, 0, 0);"><span style="color: rgb(255, 255, 255); background-color: rgb(0, 0, 0); font-family: Roboto, sans-serif;">
+        ↓</span><br style="background-color: rgb(0, 0, 0);"><span style="color: rgb(255, 255, 255); background-color: rgb(0, 0, 0); font-family: Roboto, sans-serif;">
+        筋肥大
+      </span></div>
+    </div>
+
+    <p style="background-color: rgb(0, 0, 0);"><span style="color: rgb(255, 255, 255); background-color: rgb(0, 0, 0); font-family: Roboto, sans-serif;">この3つをバランスよく刺激することが、効率的な筋肥大への近道です。</span></p>
+
+    <h3 style="background-color: rgb(0, 0, 0);"><span style="color: rgb(255, 255, 255); background-color: rgb(0, 0, 0); font-family: Roboto, sans-serif;">解説2：実践のポイントと坂本の経験</span></h3>
+    <p style="background-color: rgb(0, 0, 0);"><span style="color: rgb(255, 255, 255); background-color: rgb(0, 0, 0); font-family: Roboto, sans-serif;">条件を揃えるために必要なこと：</span></p>
+
+    <p>
+      <strong style="background-color: rgb(0, 0, 0);"><span style="color: rgb(255, 255, 255); background-color: rgb(0, 0, 0); font-family: Roboto, sans-serif;">継続性：</span></strong><br style="background-color: rgb(0, 0, 0);"><span style="color: rgb(255, 255, 255); background-color: rgb(0, 0, 0); font-family: Roboto, sans-serif;">
+      - 週2-3回、同じ部位をトレーニング</span><br style="background-color: rgb(0, 0, 0);"><span style="color: rgb(255, 255, 255); background-color: rgb(0, 0, 0); font-family: Roboto, sans-serif;">
+      - 最低でも3ヶ月は同じメニューを継続</span><br style="background-color: rgb(0, 0, 0);"><span style="color: rgb(255, 255, 255); background-color: rgb(0, 0, 0); font-family: Roboto, sans-serif;">
+      - 僕は高校2年から3年で、67kg→93kgに増量（約1年）
+    </span></p>
+
+    <p>
+      <strong style="background-color: rgb(0, 0, 0);"><span style="color: rgb(255, 255, 255); background-color: rgb(0, 0, 0); font-family: Roboto, sans-serif;">漸進性：</span></strong><br style="background-color: rgb(0, 0, 0);"><span style="color: rgb(255, 255, 255); background-color: rgb(0, 0, 0); font-family: Roboto, sans-serif;">
+      - 毎週少しずつ、重量・回数・セット数を増やす</span><br style="background-color: rgb(0, 0, 0);"><span style="color: rgb(255, 255, 255); background-color: rgb(0, 0, 0); font-family: Roboto, sans-serif;">
+      - 「前回より1repでも多く」を意識</span><br style="background-color: rgb(0, 0, 0);"><span style="color: rgb(255, 255, 255); background-color: rgb(0, 0, 0); font-family: Roboto, sans-serif;">
+      - 記録をつける（トレーニングログ）
+    </span></p>
+
+    <p>
+      <strong style="background-color: rgb(0, 0, 0);"><span style="color: rgb(255, 255, 255); background-color: rgb(0, 0, 0); font-family: Roboto, sans-serif;">栄養：</span></strong><br style="background-color: rgb(0, 0, 0);"><span style="color: rgb(255, 255, 255); background-color: rgb(0, 0, 0); font-family: Roboto, sans-serif;">
+      - PFCバランス：C4:P4:F2（僕の場合）</span><br style="background-color: rgb(0, 0, 0);"><span style="color: rgb(255, 255, 255); background-color: rgb(0, 0, 0); font-family: Roboto, sans-serif;">
+      - 総カロリー：増量期は+500kcal、減量期は-500kcal</span><br style="background-color: rgb(0, 0, 0);"><span style="color: rgb(255, 255, 255); background-color: rgb(0, 0, 0); font-family: Roboto, sans-serif;">
+      - タンパク質：体重×2-3g/日
+    </span></p>
+
+    <p>
+      <strong style="background-color: rgb(0, 0, 0);"><span style="color: rgb(255, 255, 255); background-color: rgb(0, 0, 0); font-family: Roboto, sans-serif;">休養：</span></strong><br style="background-color: rgb(0, 0, 0);"><span style="color: rgb(255, 255, 255); background-color: rgb(0, 0, 0); font-family: Roboto, sans-serif;">
+      - 睡眠：7-8時間</span><br style="background-color: rgb(0, 0, 0);"><span style="color: rgb(255, 255, 255); background-color: rgb(0, 0, 0); font-family: Roboto, sans-serif;">
+      - 同じ部位は48-72時間空ける</span><br style="background-color: rgb(0, 0, 0);"><span style="color: rgb(255, 255, 255); background-color: rgb(0, 0, 0); font-family: Roboto, sans-serif;">
+      - コンディショニングで回復を促進
+    </span></p>
+
+    <div class="diagram-box">
+      <span style="background-color: rgb(0, 0, 0); color: rgb(255, 255, 255); font-family: Roboto, sans-serif;">[チェックリスト：実践ポイント]</span>
+      <ul class="check-list">
+        <li style="background-color: rgb(0, 0, 0);"><span style="color: rgb(255, 255, 255); background-color: rgb(0, 0, 0); font-family: Roboto, sans-serif;">週2-3回、継続できるメニューがある</span></li>
+        <li style="background-color: rgb(0, 0, 0);"><span style="color: rgb(255, 255, 255); background-color: rgb(0, 0, 0); font-family: Roboto, sans-serif;">毎回、記録をつけている</span></li>
+        <li style="background-color: rgb(0, 0, 0);"><span style="color: rgb(255, 255, 255); background-color: rgb(0, 0, 0); font-family: Roboto, sans-serif;">重量・回数が少しずつ伸びている</span></li>
+        <li style="background-color: rgb(0, 0, 0);"><span style="color: rgb(255, 255, 255); background-color: rgb(0, 0, 0); font-family: Roboto, sans-serif;">PFCバランスを意識した食事</span></li>
+        <li style="background-color: rgb(0, 0, 0);"><span style="color: rgb(255, 255, 255); background-color: rgb(0, 0, 0); font-family: Roboto, sans-serif;">十分な睡眠と休養が取れている</span></li>
+        <li style="background-color: rgb(0, 0, 0);"><span style="color: rgb(255, 255, 255); background-color: rgb(0, 0, 0); font-family: Roboto, sans-serif;">コンディショニングを習慣化している</span></li>
+      </ul>
+    </div>
+
+    <p><span style="color: rgb(255, 255, 255); background-color: rgb(0, 0, 0); font-family: Roboto, sans-serif;">
+      僕が93kgまで増量できたのは、この条件を1年間、愚直に守り続けたから。</span><br style="background-color: rgb(0, 0, 0);"><span style="color: rgb(255, 255, 255); background-color: rgb(0, 0, 0); font-family: Roboto, sans-serif;">近道はありません。でも、正しい道はあります。
+    </span></p>
+
+    <div class="page-break" style="background-color: rgb(0, 0, 0);"></div>
+
+    <h2 style="background-color: rgb(0, 0, 0);"><span style="color: rgb(255, 255, 255); background-color: rgb(0, 0, 0); font-family: Roboto, sans-serif;">坂本おすすめアイテムリスト</span></h2>
+    <p style="background-color: rgb(0, 0, 0);"><span style="color: rgb(255, 255, 255); background-color: rgb(0, 0, 0); font-family: Roboto, sans-serif;">トレーニング効果を最大化するために、僕が実際に使っているアイテムを紹介します。</span></p>
+
+    <h4 style="background-color: rgb(0, 0, 0);"><span style="color: rgb(255, 255, 255); background-color: rgb(0, 0, 0); font-family: Roboto, sans-serif;">【Naboso Neuro Stick】</span></h4>
+    <p>
+      <strong style="background-color: rgb(0, 0, 0);"><span style="color: rgb(255, 255, 255); background-color: rgb(0, 0, 0); font-family: Roboto, sans-serif;">用途：</span></strong><span style="color: rgb(255, 255, 255); background-color: rgb(0, 0, 0); font-family: Roboto, sans-serif;">足裏・下肢の感覚刺激</span><br style="background-color: rgb(0, 0, 0);">
+      <strong style="background-color: rgb(0, 0, 0);"><span style="color: rgb(255, 255, 255); background-color: rgb(0, 0, 0); font-family: Roboto, sans-serif;">効果：</span></strong><span style="color: rgb(255, 255, 255); background-color: rgb(0, 0, 0); font-family: Roboto, sans-serif;">固有受容感覚の向上、足裏の神経活性化、循環改善</span><br style="background-color: rgb(0, 0, 0);">
+      <strong style="background-color: rgb(0, 0, 0);"><span style="color: rgb(255, 255, 255); background-color: rgb(0, 0, 0); font-family: Roboto, sans-serif;">使い方：</span></strong><span style="color: rgb(255, 255, 255); background-color: rgb(0, 0, 0); font-family: Roboto, sans-serif;">トレーニング前に足裏〜ふくらはぎを30秒転がす
+    </span></p>
+
+    <h4 style="background-color: rgb(0, 0, 0);"><span style="color: rgb(255, 255, 255); background-color: rgb(0, 0, 0); font-family: Roboto, sans-serif;">【CompreFloss Band（フロスバンド）】</span></h4>
+    <p>
+      <strong style="background-color: rgb(0, 0, 0);"><span style="color: rgb(255, 255, 255); background-color: rgb(0, 0, 0); font-family: Roboto, sans-serif;">用途：</span></strong><span style="color: rgb(255, 255, 255); background-color: rgb(0, 0, 0); font-family: Roboto, sans-serif;">関節の可動域改善</span><br style="background-color: rgb(0, 0, 0);">
+      <strong style="background-color: rgb(0, 0, 0);"><span style="color: rgb(255, 255, 255); background-color: rgb(0, 0, 0); font-family: Roboto, sans-serif;">効果：</span></strong><span style="color: rgb(255, 255, 255); background-color: rgb(0, 0, 0); font-family: Roboto, sans-serif;">血流制限による一時的な虚血→再灌流、関節可動域の即時改善、軟部組織の滑走性向上</span><br style="background-color: rgb(0, 0, 0);">
+      <strong style="background-color: rgb(0, 0, 0);"><span style="color: rgb(255, 255, 255); background-color: rgb(0, 0, 0); font-family: Roboto, sans-serif;">使い方：</span></strong><span style="color: rgb(255, 255, 255); background-color: rgb(0, 0, 0); font-family: Roboto, sans-serif;">関節周辺に巻いて、軽い運動を30-60秒
+    </span></p>
+
+    <h4 style="background-color: rgb(0, 0, 0);"><span style="color: rgb(255, 255, 255); background-color: rgb(0, 0, 0); font-family: Roboto, sans-serif;">【ストレッチポール】</span></h4>
+    <p>
+      <strong style="background-color: rgb(0, 0, 0);"><span style="color: rgb(255, 255, 255); background-color: rgb(0, 0, 0); font-family: Roboto, sans-serif;">用途：</span></strong><span style="color: rgb(255, 255, 255); background-color: rgb(0, 0, 0); font-family: Roboto, sans-serif;">胸郭・脊柱の調整</span><br style="background-color: rgb(0, 0, 0);">
+      <strong style="background-color: rgb(0, 0, 0);"><span style="color: rgb(255, 255, 255); background-color: rgb(0, 0, 0); font-family: Roboto, sans-serif;">効果：</span></strong><span style="color: rgb(255, 255, 255); background-color: rgb(0, 0, 0); font-family: Roboto, sans-serif;">胸椎伸展の改善、肋骨の位置調整、肩甲骨の可動性向上</span><br style="background-color: rgb(0, 0, 0);">
+      <strong style="background-color: rgb(0, 0, 0);"><span style="color: rgb(255, 255, 255); background-color: rgb(0, 0, 0); font-family: Roboto, sans-serif;">使い方：</span></strong><span style="color: rgb(255, 255, 255); background-color: rgb(0, 0, 0); font-family: Roboto, sans-serif;">仰向けで5-10分、呼吸を意識
+    </span></p>
+
+    <h4 style="background-color: rgb(0, 0, 0);"><span style="color: rgb(255, 255, 255); background-color: rgb(0, 0, 0); font-family: Roboto, sans-serif;">【骨盤調整器具】</span></h4>
+    <p>
+      <strong style="background-color: rgb(0, 0, 0);"><span style="color: rgb(255, 255, 255); background-color: rgb(0, 0, 0); font-family: Roboto, sans-serif;">用途：</span></strong><span style="color: rgb(255, 255, 255); background-color: rgb(0, 0, 0); font-family: Roboto, sans-serif;">骨盤位置の最適化</span><br style="background-color: rgb(0, 0, 0);">
+      <strong style="background-color: rgb(0, 0, 0);"><span style="color: rgb(255, 255, 255); background-color: rgb(0, 0, 0); font-family: Roboto, sans-serif;">効果：</span></strong><span style="color: rgb(255, 255, 255); background-color: rgb(0, 0, 0); font-family: Roboto, sans-serif;">骨盤前傾・後傾の調整、腰椎の安定性向上、下肢の連動改善</span><br style="background-color: rgb(0, 0, 0);">
+      <strong style="background-color: rgb(0, 0, 0);"><span style="color: rgb(255, 255, 255); background-color: rgb(0, 0, 0); font-family: Roboto, sans-serif;">使い方：</span></strong><span style="color: rgb(255, 255, 255); background-color: rgb(0, 0, 0); font-family: Roboto, sans-serif;">トレーニング前に5分
+    </span></p>
+
+    <h4 style="background-color: rgb(0, 0, 0);"><span style="color: rgb(255, 255, 255); background-color: rgb(0, 0, 0); font-family: Roboto, sans-serif;">【マッサージガン】</span></h4>
+    <p>
+      <strong style="background-color: rgb(0, 0, 0);"><span style="color: rgb(255, 255, 255); background-color: rgb(0, 0, 0); font-family: Roboto, sans-serif;">用途：</span></strong><span style="color: rgb(255, 255, 255); background-color: rgb(0, 0, 0); font-family: Roboto, sans-serif;">筋膜リリース・回復促進</span><br style="background-color: rgb(0, 0, 0);">
+      <strong style="background-color: rgb(0, 0, 0);"><span style="color: rgb(255, 255, 255); background-color: rgb(0, 0, 0); font-family: Roboto, sans-serif;">効果：</span></strong><span style="color: rgb(255, 255, 255); background-color: rgb(0, 0, 0); font-family: Roboto, sans-serif;">筋緊張の緩和、血流促進、トレーニング後の回復促進</span><br style="background-color: rgb(0, 0, 0);">
+      <strong style="background-color: rgb(0, 0, 0);"><span style="color: rgb(255, 255, 255); background-color: rgb(0, 0, 0); font-family: Roboto, sans-serif;">使い方：</span></strong><span style="color: rgb(255, 255, 255); background-color: rgb(0, 0, 0); font-family: Roboto, sans-serif;">各部位30-60秒、痛みが出ない範囲で
+    </span></p>
+
+    <p style="font-size: 0.9em; background-color: rgb(0, 0, 0);"><span style="color: rgb(255, 255, 255); background-color: rgb(0, 0, 0); font-family: Roboto, sans-serif;">
+      ※これらのアイテムは「必須」ではありません。まずは基本（トレーニング・栄養・休養）を固めてから、必要に応じて導入してください。
+    </span></p>
+
+    <div class="page-break" style="background-color: rgb(0, 0, 0);"></div>
+
+    <h2 style="background-color: rgb(0, 0, 0);"><span style="color: rgb(255, 255, 255); background-color: rgb(0, 0, 0); font-family: Roboto, sans-serif;">まとめ</span></h2>
+
+    <h3 style="background-color: rgb(0, 0, 0);"><span style="color: rgb(255, 255, 255); background-color: rgb(0, 0, 0); font-family: Roboto, sans-serif;">本日のポイント：</span></h3>
+    <ol>
+      <li>
+        <strong style="background-color: rgb(0, 0, 0);"><span style="color: rgb(255, 255, 255); background-color: rgb(0, 0, 0); font-family: Roboto, sans-serif;">POF法で"刺激の取りこぼし"をなくす</span></strong><br style="background-color: rgb(0, 0, 0);"><span style="color: rgb(255, 255, 255); background-color: rgb(0, 0, 0); font-family: Roboto, sans-serif;">
+        → ミッド・ストレッチ・コントラクトの3局面を揃える</span><br style="background-color: rgb(0, 0, 0);"><span style="color: rgb(255, 255, 255); background-color: rgb(0, 0, 0); font-family: Roboto, sans-serif;">
+        → 1部位＝3種目まで
+      </span></li>
+      <li>
+        <strong style="background-color: rgb(0, 0, 0);"><span style="color: rgb(255, 255, 255); background-color: rgb(0, 0, 0); font-family: Roboto, sans-serif;">姿勢が整うと、効かせられる</span></strong><br style="background-color: rgb(0, 0, 0);"><span style="color: rgb(255, 255, 255); background-color: rgb(0, 0, 0); font-family: Roboto, sans-serif;">
+        → コンディショニング4ステップ（Inhibit→Lengthen→Activate→Integrate）</span><br style="background-color: rgb(0, 0, 0);"><span style="color: rgb(255, 255, 255); background-color: rgb(0, 0, 0); font-family: Roboto, sans-serif;">
+        → 上半身優先で代償動作を防ぐ
+      </span></li>
+      <li>
+        <strong style="background-color: rgb(0, 0, 0);"><span style="color: rgb(255, 255, 255); background-color: rgb(0, 0, 0); font-family: Roboto, sans-serif;">身体を変化させる強度とは？</span></strong><br style="background-color: rgb(0, 0, 0);"><span style="color: rgb(255, 255, 255); background-color: rgb(0, 0, 0); font-family: Roboto, sans-serif;">
+        → %1RMは目安、感覚を磨く</span><br style="background-color: rgb(0, 0, 0);"><span style="color: rgb(255, 255, 255); background-color: rgb(0, 0, 0); font-family: Roboto, sans-serif;">
+        → 全強度を使い分ける
+      </span></li>
+      <li>
+        <strong style="background-color: rgb(0, 0, 0);"><span style="color: rgb(255, 255, 255); background-color: rgb(0, 0, 0); font-family: Roboto, sans-serif;">筋肉を成長させるために必要なこと</span></strong><br style="background-color: rgb(0, 0, 0);"><span style="color: rgb(255, 255, 255); background-color: rgb(0, 0, 0); font-family: Roboto, sans-serif;">
+        → 筋肥大の3条件（メカニカルテンション・代謝ストレス・筋損傷）</span><br style="background-color: rgb(0, 0, 0);"><span style="color: rgb(255, 255, 255); background-color: rgb(0, 0, 0); font-family: Roboto, sans-serif;">
+        → 継続性・漸進性・栄養・休養
+      </span></li>
+    </ol>
+
+    <p style="font-weight: bold; font-size: 14pt; margin-top: 20px; text-align: center"><span style="color: rgb(255, 255, 255); background-color: rgb(0, 0, 0); font-family: Roboto, sans-serif;">
+      デカくなるのに、魔法はありません。</span><br style="background-color: rgb(0, 0, 0);"><span style="color: rgb(255, 255, 255); background-color: rgb(0, 0, 0); font-family: Roboto, sans-serif;">でも、正しい道はあります。
+    </span></p>
+    <p style="text-align: center; background-color: rgb(0, 0, 0);"><span style="color: rgb(255, 255, 255); background-color: rgb(0, 0, 0); font-family: Roboto, sans-serif;">今日学んだことを、明日からのトレーニングに活かしてください。</span></p>
+
+    <hr style="margin: 30px 0px; background-color: rgb(0, 0, 0);">
+
+    <h3 style="background-color: rgb(0, 0, 0);"><span style="color: rgb(255, 255, 255); background-color: rgb(0, 0, 0); font-family: Roboto, sans-serif;">質疑応答タイム</span></h3>
+    <p><span style="color: rgb(255, 255, 255); background-color: rgb(0, 0, 0); font-family: Roboto, sans-serif;">
+      ここまでの内容で、疑問・質問があればお気軽にどうぞ！</span><br style="background-color: rgb(0, 0, 0);"><span style="color: rgb(255, 255, 255); background-color: rgb(0, 0, 0); font-family: Roboto, sans-serif;">実際のメニュー相談、フォームチェック、個別アドバイスも承ります。
+    </span></p>
+
+    <hr style="margin: 30px 0px; background-color: rgb(0, 0, 0);">
+
+    <h3 style="background-color: rgb(0, 0, 0);"><span style="color: rgb(255, 255, 255); background-color: rgb(0, 0, 0); font-family: Roboto, sans-serif;">次回セミナー予告</span></h3>
+    <p><strong style="background-color: rgb(0, 0, 0);"><span style="color: rgb(255, 255, 255); background-color: rgb(0, 0, 0); font-family: Roboto, sans-serif;">「坂本流！！減量セミナー　減量準備編」</span></strong></p>
+    <ul>
+      <li style="background-color: rgb(0, 0, 0);"><span style="color: rgb(255, 255, 255); background-color: rgb(0, 0, 0); font-family: Roboto, sans-serif;">減量を成功させるための準備</span></li>
+      <li style="background-color: rgb(0, 0, 0);"><span style="color: rgb(255, 255, 255); background-color: rgb(0, 0, 0); font-family: Roboto, sans-serif;">カロリー設定と食事管理</span></li>
+      <li style="background-color: rgb(0, 0, 0);"><span style="color: rgb(255, 255, 255); background-color: rgb(0, 0, 0); font-family: Roboto, sans-serif;">筋肉を残して脂肪を落とす戦略</span></li>
+    </ul>
+    <p style="background-color: rgb(0, 0, 0);"><span style="color: rgb(255, 255, 255); background-color: rgb(0, 0, 0); font-family: Roboto, sans-serif;">お楽しみに！</span></p>
+
+    <div class="page-break" style="background-color: rgb(0, 0, 0);"></div>
+
+    <div style="text-align: center; margin-top: 50%">
+      <h2 style="background-color: rgb(0, 0, 0);"><span style="color: rgb(255, 255, 255); background-color: rgb(0, 0, 0); font-family: Roboto, sans-serif;">ご参加ありがとうございました！</span></h2>
+      <p style="background-color: rgb(0, 0, 0);"><span style="color: rgb(255, 255, 255); background-color: rgb(0, 0, 0); font-family: Roboto, sans-serif;">講師：坂本陽斗</span></p>
+      <p style="background-color: rgb(0, 0, 0);"><span style="color: rgb(255, 255, 255); background-color: rgb(0, 0, 0); font-family: Roboto, sans-serif;">場所：ゴールドジム本八幡千葉</span></p>
+      <p style="background-color: rgb(0, 0, 0);"><span style="color: rgb(255, 255, 255); background-color: rgb(0, 0, 0); font-family: Roboto, sans-serif;">日付：2026年1月17日</span></p>
+      <br style="background-color: rgb(0, 0, 0);"><br style="background-color: rgb(0, 0, 0);">
+      <p style="font-size: 0.8em; color: rgb(153, 153, 153); background-color: rgb(0, 0, 0);"><span style="color: rgb(255, 255, 255); background-color: rgb(0, 0, 0); font-family: Roboto, sans-serif;">※本資料の無断転載・複製を禁じます。</span></p>
+    </div>
+  
+
+</body></html>
